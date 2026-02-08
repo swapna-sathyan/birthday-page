@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sanju Ettaa ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  text-align:center;
+  color:white;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  overflow-x:hidden;
+  transition:1s;
+}
+
+.container{
+  padding-top:100px;
+}
+
+h1{
+  font-size:32px;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.yes{background:#00ff88;}
+.no{background:#ff4444;color:white;}
+
+.hidden{
+  display:none;
+  margin-top:40px;
+  font-size:22px;
+  line-height:1.8;
+}
+
+/* Caption Box */
+.captionBox{
+  background: rgba(0,0,0,0.5);
+  padding:20px;
+  margin:40px auto;
+  width:80%;
+  border-radius:20px;
+}
+
+.captionMalayalam{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.captionEnglish{
+  font-size:20px;
+  margin-top:15px;
+}
+
+/* Falling Hugs */
+.hug{
+  position:fixed;
+  top:-10px;
+  font-size:24px;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform: translateY(110vh);
+    opacity:0;
+  }
+}
+
+a{
+  color:white;
+  font-size:18px;
+  font-weight:bold;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Sanju Ettan Happy Birthday To You ❤️</h1>
+
+<h2>Do you love me? 💖</h2>
+
+<button class="yes" onclick="yesClick()">YES</button>
+<button class="no" onclick="noClick()">NO</button>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=npVK3ZBtInA" target="_blank">
+🎵 Play Our Song – Vennila Kombile Raappadi
+</a>
+
+<div id="loveContent" class="hidden">
+
+<div class="captionBox">
+
+<p class="captionMalayalam">
+വെണ്ണിലാക്കൊമ്പിലെ രാപ്പാടി എന്നുമീ എട്ടന്റെ ശിങ്കാരി ❤️
+</p>
+
+<p class="captionEnglish">
+Happy Birthday to the most caring brother. 🎂 <br>
+You are my biggest strength and my safest place. ❤️ <br>
+Life feels brighter because you are in it. ✨ <br>
+I am always proud to be your little sister. 💖 <br>
+May your life always be filled with happiness and success. 💞
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function yesClick(){
+  document.getElementById("loveContent").style.display="block";
+
+  // Change background to your photo
+  document.body.style.background =
+  "url('https://drive.google.com/uc?export=view&id=FILE_ID') center/cover no-repeat";
+  // Start falling hugs
+  setInterval(function(){
+    const hug=document.createElement("div");
+    hug.classList.add("hug");
+    hug.innerHTML="🤗";
+    hug.style.left=Math.random()*100+"vw";
+    hug.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(hug);
+    setTimeout(()=>{hug.remove();},6000);
+  },300);
+}
+
+function noClick(){
+  alert("Please don't leave me 😢");
+}
+
+</script>
+
+</body>
+</html>
